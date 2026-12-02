@@ -1,12 +1,12 @@
 {
-  "updated_utc": "2026-12-02T12:00:15Z",
+  "updated_utc": "2026-12-02T16:13:33Z",
   "metrics": {
     "transsafe-video": {
       "kind": "bilibili",
       "metric": "views",
       "count": 350,
       "display": "350 views",
-      "updated_utc": "2026-12-02T12:00:09Z",
+      "updated_utc": "2026-12-02T16:13:18Z",
       "bvid": "BV1DcPvzVEoT"
     },
     "transsafe-code": {
@@ -14,7 +14,7 @@
       "metric": "stars",
       "count": 0,
       "display": "0 stars",
-      "updated_utc": "2026-12-02T12:00:10Z",
+      "updated_utc": "2026-12-02T16:13:18Z",
       "repo": "JoeJoeOvO/Transfer-Your-Safety"
     },
     "safetyfirst-video": {
@@ -30,7 +30,7 @@
       "metric": "stars",
       "count": 5,
       "display": "5 stars",
-      "updated_utc": "2026-12-02T12:00:11Z",
+      "updated_utc": "2026-12-02T16:13:25Z",
       "repo": "JoeJoeOvO/Safety-first"
     },
     "idmb-code": {
@@ -38,7 +38,7 @@
       "metric": "stars",
       "count": 6,
       "display": "6 stars",
-      "updated_utc": "2026-12-02T12:00:14Z",
+      "updated_utc": "2026-12-02T16:13:26Z",
       "repo": "CLASS-Lab/BlueROV2Heavy-Gazebo-with-IDMB-CBF-DOB"
     },
     "cac-video": {
@@ -54,7 +54,7 @@
       "metric": "stars",
       "count": 1,
       "display": "1 star",
-      "updated_utc": "2026-12-02T12:00:15Z",
+      "updated_utc": "2026-12-02T16:13:33Z",
       "repo": "JoeJoeOvO/Certificated-Actor-Critic"
     }
   }
