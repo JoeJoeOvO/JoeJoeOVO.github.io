@@ -143,12 +143,12 @@ h2 {
   padding-left: 11px;
   border-left: 2px solid #d7e2eb;
   color: #47515a;
-  font-size: 15px;
-  line-height: 1.55;
+  font-size: 14px;
+  line-height: 1.4;
 }
 
 .news-entry + .news-entry {
-  margin-top: 14px;
+  margin-top: 8px;
 }
 
 .news-date {
@@ -161,12 +161,12 @@ h2 {
 
 .news-paper {
   display: block;
-  margin: 4px 0;
+  margin: 2px 0;
   color: #355f83;
-  font-size: 16px;
-  font-weight: 700;
+  font-size: 14px;
+  font-weight: 400;
   font-style: italic;
-  line-height: 1.5;
+  line-height: 1.4;
 }
 
 .news-venue {
