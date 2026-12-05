@@ -162,8 +162,11 @@ h2 {
 .news-paper {
   display: block;
   margin: 2px 0;
+  padding: 3px 6px;
+  background: #f3f6f9;
+  box-shadow: 0 1px 3px rgba(47, 52, 55, 0.12);
   color: #355f83;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 400;
   font-style: italic;
   line-height: 1.4;
