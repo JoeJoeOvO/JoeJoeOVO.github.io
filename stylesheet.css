@@ -148,7 +148,7 @@ h2 {
 }
 
 .news-entry + .news-entry {
-  margin-top: 9px;
+  margin-top: 14px;
 }
 
 .news-date {
@@ -160,8 +160,13 @@ h2 {
 }
 
 .news-paper {
+  display: block;
+  margin: 4px 0;
   color: #355f83;
-  font-weight: 600;
+  font-size: 16px;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.5;
 }
 
 .news-venue {
