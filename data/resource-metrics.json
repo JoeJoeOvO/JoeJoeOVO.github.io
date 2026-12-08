@@ -1,12 +1,12 @@
 {
-  "updated_utc": "2026-12-08T06:46:25Z",
+  "updated_utc": "2026-12-08T12:00:37Z",
   "metrics": {
     "transsafe-video": {
       "kind": "bilibili",
       "metric": "views",
-      "count": 351,
-      "display": "351 views",
-      "updated_utc": "2026-12-05T12:00:07Z",
+      "count": 353,
+      "display": "353 views",
+      "updated_utc": "2026-12-08T12:00:32Z",
       "bvid": "BV1DcPvzVEoT"
     },
     "transsafe-code": {
@@ -14,15 +14,15 @@
       "metric": "stars",
       "count": 0,
       "display": "0 stars",
-      "updated_utc": "2026-12-08T06:46:09Z",
+      "updated_utc": "2026-12-08T12:00:33Z",
       "repo": "JoeJoeOvO/Transfer-Your-Safety"
     },
     "safetyfirst-video": {
       "kind": "bilibili",
       "metric": "views",
-      "count": 1968,
+      "count": 1969,
       "display": "2.0k views",
-      "updated_utc": "2026-12-05T12:00:09Z",
+      "updated_utc": "2026-12-08T12:00:33Z",
       "bvid": "BV1yk2MBUE13"
     },
     "safetyfirst-code": {
@@ -30,7 +30,7 @@
       "metric": "stars",
       "count": 5,
       "display": "5 stars",
-      "updated_utc": "2026-12-08T06:46:17Z",
+      "updated_utc": "2026-12-08T12:00:35Z",
       "repo": "JoeJoeOvO/Safety-first"
     },
     "idmb-code": {
@@ -38,15 +38,15 @@
       "metric": "stars",
       "count": 6,
       "display": "6 stars",
-      "updated_utc": "2026-12-08T06:46:17Z",
+      "updated_utc": "2026-12-08T12:00:36Z",
       "repo": "CLASS-Lab/BlueROV2Heavy-Gazebo-with-IDMB-CBF-DOB"
     },
     "cac-video": {
       "kind": "bilibili",
       "metric": "views",
-      "count": 2484,
+      "count": 2487,
       "display": "2.5k views",
-      "updated_utc": "2026-12-05T12:00:10Z",
+      "updated_utc": "2026-12-08T12:00:36Z",
       "bvid": "BV1aTFLeWEki"
     },
     "cac-code": {
@@ -54,7 +54,7 @@
       "metric": "stars",
       "count": 1,
       "display": "1 star",
-      "updated_utc": "2026-12-08T06:46:25Z",
+      "updated_utc": "2026-12-08T12:00:37Z",
       "repo": "JoeJoeOvO/Certificated-Actor-Critic"
     }
   }
